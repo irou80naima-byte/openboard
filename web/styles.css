@@ -1,1 +1,1 @@
-body { margin: 0; font-family: Arial, sans-serif; background: lavender; }
+body{margin:0;font:14px Arial;background:#e9e6ef;color:#302d3b}.app-shell{height:100vh;display:flex;padding:14px}.sidebar{width:245px;background:#c2b3f1;padding:14px}.main-area{flex:1;background:#f7f5fa}.board{display:flex;gap:12px;overflow:auto}.lane{min-width:220px;background:#eae7f0;padding:10px;border-radius:14px}.task-card{background:white;border:1px solid #ddd;padding:10px;margin:8px;border-radius:10px}.detail-panel{width:300px}.hidden{display:none}
