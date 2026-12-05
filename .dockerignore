@@ -1,0 +1,12 @@
+.git
+.github
+core
+Sources
+tools
+samples
+AGENTS.md
+CONTRIBUTING.md
+Info.plist.in
+Package.swift
+README.md
+LICENSE
